@@ -7,7 +7,7 @@ import Experience from "@/components/Experience";
 import Contact from "@/components/Contact";
 import { getPortfolioData } from "@/lib/portfolio-store";
 
-export const dynamic = "force-dynamic";
+export const dynamic = "force-static";
 
 export default async function Home() {
   const data = await getPortfolioData();
