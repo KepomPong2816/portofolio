@@ -1,0 +1,334 @@
+{
+  "profile": {
+    "name": "Oki Bilal Indratama",
+    "brandName": "OkiBilal",
+    "roleTitle": {
+      "id": "Back End Developer",
+      "en": "Back End Developer"
+    },
+    "available": true,
+    "email": "oki.bilal@example.com",
+    "location": {
+      "id": "Malang, Jawa Timur — Indonesia",
+      "en": "Malang, East Java — Indonesia"
+    },
+    "avatarUrl": "/images/profile.jpg",
+    "cvUrl": "/cv/cv-oki-bilal-indratama.pdf",
+    "stats": {
+      "projects": "10+",
+      "years": "3+"
+    },
+    "socials": {
+      "github": "https://github.com/okibilal",
+      "linkedin": "https://linkedin.com/in/oki-bilal-indratama",
+      "instagram": "https://instagram.com/okibilal",
+      "x": "https://x.com/okibilal"
+    }
+  },
+  "services": [
+    {
+      "id": "srv-api",
+      "icon": "server",
+      "title": {
+        "id": "Arsitektur RESTful API & Backend",
+        "en": "RESTful API & Backend Architecture"
+      },
+      "description": {
+        "id": "Merancang dan membangun API yang cepat, terstruktur, dan aman menggunakan Laravel maupun Golang dengan autentikasi JWT/OAuth dan dokumentasi rapi.",
+        "en": "Designing and building fast, structured, and secure APIs using Laravel or Golang with JWT/OAuth authentication and clean documentation."
+      },
+      "tags": ["Laravel", "Golang", "REST API", "JWT"],
+      "accent": "from-blue-500 to-cyan-400"
+    },
+    {
+      "id": "srv-payment",
+      "icon": "credit-card",
+      "title": {
+        "id": "Integrasi Payment Gateway",
+        "en": "Payment Gateway Integration"
+      },
+      "description": {
+        "id": "Implementasi alur pembayaran otomatis, webhook verification, rekonsiliasi transaksi, dan idempotency menggunakan Midtrans maupun Durianpay.",
+        "en": "Implementing automated payment flows, webhook verification, transaction reconciliation, and idempotency with Midtrans and Durianpay."
+      },
+      "tags": ["Midtrans", "Durianpay", "Webhook", "Idempotency"],
+      "accent": "from-purple-500 to-pink-400"
+    },
+    {
+      "id": "srv-iot",
+      "icon": "cpu",
+      "title": {
+        "id": "Sistem IoT Real-Time & Worker",
+        "en": "Real-Time IoT & Background Workers"
+      },
+      "description": {
+        "id": "Pengembangan komunikasi perangkat IoT berbasis MQTT, pemrosesan antrean (queue worker), dan event-driven pipeline untuk transaksi real-time.",
+        "en": "Developing MQTT-based IoT device communication, queue workers, and event-driven pipelines for real-time transaction processing."
+      },
+      "tags": ["MQTT", "Redis", "Queue Worker", "WebSocket"],
+      "accent": "from-emerald-500 to-teal-400"
+    },
+    {
+      "id": "srv-cloud",
+      "icon": "database",
+      "title": {
+        "id": "Optimasi Database & Cloud Storage",
+        "en": "Database Optimization & Cloud Infra"
+      },
+      "description": {
+        "id": "Perancangan skema MySQL yang efisien, caching menggunakan Redis, manajemen objek AWS S3, serta deployment di VPS Linux.",
+        "en": "Efficient MySQL schema design, Redis caching strategies, AWS S3 object storage management, and Linux VPS deployment."
+      },
+      "tags": ["MySQL", "Redis", "AWS S3", "VPS"],
+      "accent": "from-amber-500 to-orange-400"
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-iot-mqtt",
+      "title": "Real-Time IoT MQTT Transaction Engine",
+      "category": "IoT",
+      "description": {
+        "id": "Platform backend berbasis MQTT dan Laravel untuk memantau status perangkat IoT serta memproses transaksi secara real-time dengan latensi rendah.",
+        "en": "An MQTT and Laravel-powered backend platform for monitoring IoT device telemetry and processing real-time transactions with low latency."
+      },
+      "highlights": {
+        "id": [
+          "Broker MQTT dengan topic isolation per perangkat",
+          "Queue worker asinkron untuk mencatat log transaksi",
+          "Dashboard monitoring status perangkat real-time"
+        ],
+        "en": [
+          "MQTT broker with per-device topic isolation",
+          "Asynchronous queue workers for transaction logging",
+          "Real-time device status monitoring dashboard"
+        ]
+      },
+      "tags": ["Laravel", "MQTT", "Redis", "MySQL", "Worker"],
+      "imageUrl": "/images/projects/iot-mqtt.jpg",
+      "repoUrl": "",
+      "liveUrl": "",
+      "featured": true
+    },
+    {
+      "id": "proj-stikes-pmb",
+      "title": "PMB & Sistem Informasi Akademik (SIA)",
+      "category": "Academic",
+      "description": {
+        "id": "Sistem terintegrasi untuk Penerimaan Mahasiswa Baru dan pengelolaan data akademik dosen serta mahasiswa di STIKES Pemkab Jombang.",
+        "en": "An integrated Student Admission (PMB) and Academic Information System managing academic and administrative workflows at STIKES Pemkab Jombang."
+      },
+      "highlights": {
+        "id": [
+          "Alur pendaftaran online, verifikasi berkas, & seleksi",
+          "Integrasi pembayaran biaya pendaftaran otomatis",
+          "Pengelolaan KRS, nilai, dan data dosen/mahasiswa"
+        ],
+        "en": [
+          "Online registration, document verification, & selection flow",
+          "Automated registration fee payment integration",
+          "Course registration (KRS), grading, and lecturer/student records"
+        ]
+      },
+      "tags": ["Laravel", "MySQL", "Payment Gateway", "REST API"],
+      "imageUrl": "/images/projects/stikes-sia.jpg",
+      "repoUrl": "",
+      "liveUrl": "",
+      "featured": true
+    },
+    {
+      "id": "proj-sijawara",
+      "title": "SIJAWARA Business Incubator LMS",
+      "category": "Fullstack",
+      "description": {
+        "id": "Platform e-learning dan inkubator bisnis untuk UPT Pelatihan Dinas Koperasi & UKM Jawa Timur guna mendukung pembelajaran daring UMKM.",
+        "en": "An e-learning and business incubator platform for East Java Cooperatives & SMEs Training Unit to support online entrepreneurship learning."
+      },
+      "highlights": {
+        "id": [
+          "Manajemen materi pembelajaran & modul pelatihan UMKM",
+          "Penyimpanan aset media & dokumen menggunakan AWS S3",
+          "Pelacakan progres peserta dan evaluasi daring"
+        ],
+        "en": [
+          "Course & SME training module management",
+          "Media & document storage backed by AWS S3",
+          "Participant progress tracking and online assessments"
+        ]
+      },
+      "tags": ["Laravel", "AWS S3", "MySQL", "Bootstrap"],
+      "imageUrl": "/images/projects/sijawara.jpg",
+      "repoUrl": "",
+      "liveUrl": "",
+      "featured": true
+    },
+    {
+      "id": "proj-ubhinus-core",
+      "title": "University Core Backend & API Gateway",
+      "category": "Backend",
+      "description": {
+        "id": "Layanan back-end inti untuk operasional sistem informasi universitas dengan autentikasi JWT dan caching Redis.",
+        "en": "Core back-end services supporting university information system operations with JWT authentication and Redis caching."
+      },
+      "highlights": {
+        "id": [
+          "Standardisasi RESTful API antar modul kampus",
+          "Caching query berat dengan Redis untuk performa optimal",
+          "Role-based access control (RBAC) berbasis JWT"
+        ],
+        "en": [
+          "Standardized RESTful APIs across campus modules",
+          "Heavy query caching with Redis for optimal throughput",
+          "JWT-based role-based access control (RBAC)"
+        ]
+      },
+      "tags": ["Golang", "Laravel", "JWT", "Redis", "MySQL"],
+      "imageUrl": "/images/projects/ubhinus-api.jpg",
+      "repoUrl": "",
+      "liveUrl": "",
+      "featured": false
+    }
+  ],
+  "experiences": [
+    {
+      "id": "exp-1",
+      "role": {
+        "id": "Back End Developer",
+        "en": "Back End Developer"
+      },
+      "company": "PT. Digiponic Maju Jaya",
+      "period": {
+        "id": "Nov 2025 – Saat ini",
+        "en": "Nov 2025 – Present"
+      },
+      "location": "On-site · Malang",
+      "description": {
+        "id": "Merancang dan mengembangkan aplikasi web berbasis MQTT untuk sistem transaksi IoT secara real-time.",
+        "en": "Designing and developing MQTT-based web applications for real-time IoT transaction systems."
+      },
+      "impact": {
+        "id": "Menangani komunikasi dua arah perangkat IoT dan memastikan pencatatan transaksi berjalan andal secara real-time.",
+        "en": "Handling bidirectional IoT device communication and ensuring reliable real-time transaction recording."
+      },
+      "responsibilities": {
+        "id": [
+          "Merancang arsitektur subscriber/publisher MQTT untuk transaksi perangkat IoT",
+          "Membangun queue worker & validasi payload agar transaksi tetap konsisten",
+          "Mengoptimalkan query database dan monitoring status perangkat"
+        ],
+        "en": [
+          "Designed MQTT subscriber/publisher architecture for IoT device transactions",
+          "Built queue workers and payload validation to ensure transaction consistency",
+          "Optimized database queries and device health monitoring"
+        ]
+      },
+      "tags": ["MQTT", "IoT", "Laravel", "Real-time"],
+      "accent": "from-blue-500 to-cyan-400"
+    },
+    {
+      "id": "exp-2",
+      "role": {
+        "id": "Web Developer",
+        "en": "Web Developer"
+      },
+      "company": "STIKES Pemkab Jombang",
+      "period": {
+        "id": "Jan 2025 – Saat ini",
+        "en": "Jan 2025 – Present"
+      },
+      "location": "Freelance",
+      "description": {
+        "id": "Mengembangkan Sistem Penerimaan Mahasiswa Baru (PMB) dan Sistem Informasi Akademik untuk pengelolaan data akademik serta administratif dosen dan mahasiswa.",
+        "en": "Developing a Student Admission System (PMB) and Academic Information System for managing academic and administrative data of lecturers and students."
+      },
+      "impact": {
+        "id": "Mendigitalisasi alur pendaftaran mahasiswa baru hingga manajemen administrasi akademik dalam satu ekosistem.",
+        "en": "Digitized end-to-end student admission workflows and academic administration into a unified ecosystem."
+      },
+      "responsibilities": {
+        "id": [
+          "Membangun modul PMB online termasuk verifikasi berkas dan seleksi",
+          "Mengembangkan modul SIA untuk KRS, nilai, dan pelaporan akademik",
+          "Menjaga integritas data relasional mahasiswa, dosen, dan keuangan"
+        ],
+        "en": [
+          "Built online admission (PMB) modules including document verification and selection",
+          "Developed Academic Information System modules for KRS, grading, and reporting",
+          "Maintained relational data integrity across students, lecturers, and finance"
+        ]
+      },
+      "tags": ["Laravel", "MySQL", "SIA", "PMB"],
+      "accent": "from-purple-500 to-pink-400"
+    },
+    {
+      "id": "exp-3",
+      "role": {
+        "id": "Back End Developer",
+        "en": "Back End Developer"
+      },
+      "company": "Protik UBHINUS Malang",
+      "period": {
+        "id": "Mar 2024 – Nov 2025",
+        "en": "Mar 2024 – Nov 2025"
+      },
+      "location": "Hybrid",
+      "description": {
+        "id": "Bertanggung jawab atas pengembangan dan pemeliharaan sisi back-end dari sistem universitas untuk mendukung operasional kampus.",
+        "en": "Responsible for developing and maintaining the back-end of the university system to support campus operations."
+      },
+      "impact": {
+        "id": "Meningkatkan stabilitas layanan API internal kampus dan mempercepat respons endpoint menggunakan caching Redis.",
+        "en": "Improved internal campus API stability and accelerated endpoint response times using Redis caching."
+      },
+      "responsibilities": {
+        "id": [
+          "Mengembangkan RESTful API untuk berbagai layanan operasional kampus",
+          "Mengimplementasikan autentikasi JWT dan otorisasi berbasis peran",
+          "Melakukan pemeliharaan server, caching Redis, dan perbaikan bug produksi"
+        ],
+        "en": [
+          "Developed RESTful APIs for multiple campus operational services",
+          "Implemented JWT authentication and role-based authorization",
+          "Managed server maintenance, Redis caching, and production bug fixes"
+        ]
+      },
+      "tags": ["REST API", "Backend", "JWT", "Redis"],
+      "accent": "from-emerald-500 to-teal-400"
+    },
+    {
+      "id": "exp-4",
+      "role": {
+        "id": "Web Developer",
+        "en": "Web Developer"
+      },
+      "company": "UPT Pelatihan Dinas Koperasi & UKM Jatim",
+      "period": {
+        "id": "Sep 2024 – Jul 2025",
+        "en": "Sep 2024 – Jul 2025"
+      },
+      "location": "Remote",
+      "description": {
+        "id": "Mengembangkan platform Inkubator Bisnis SIJAWARA untuk mendukung pembelajaran daring bagi pelaku koperasi dan UMKM di Jawa Timur.",
+        "en": "Developing the SIJAWARA Business Incubator platform to support online learning for cooperatives and SMEs in East Java."
+      },
+      "impact": {
+        "id": "Memfasilitasi akses pembelajaran daring dan pendampingan bisnis bagi pelaku UMKM di seluruh Jawa Timur.",
+        "en": "Facilitated online learning access and business mentoring for SMEs across East Java."
+      },
+      "responsibilities": {
+        "id": [
+          "Membangun fitur kelas daring, materi pelatihan, dan evaluasi peserta",
+          "Mengintegrasikan penyimpanan file dan media pembelajaran ke Amazon S3",
+          "Mengoptimalkan performa aplikasi untuk akses peserta dari berbagai daerah"
+        ],
+        "en": [
+          "Built online course features, training materials, and participant evaluations",
+          "Integrated learning media and document storage with Amazon S3",
+          "Optimized application performance for participants across regions"
+        ]
+      },
+      "tags": ["E-Learning", "Laravel", "AWS", "S3"],
+      "accent": "from-amber-500 to-orange-400"
+    }
+  ]
+}
