@@ -3,28 +3,85 @@
     "name": "Oki Bilal Indratama",
     "brandName": "OkiBilal",
     "roleTitle": {
-      "id": "Back End Developer",
-      "en": "Back End Developer"
+      "id": "Backend & Full-Stack Developer",
+      "en": "Backend & Full-Stack Developer"
     },
     "available": true,
-    "email": "oki.bilal@example.com",
+    "email": "indratama2816@gmail.com",
     "location": {
       "id": "Malang, Jawa Timur — Indonesia",
       "en": "Malang, East Java — Indonesia"
     },
-    "avatarUrl": "/images/profile.jpg",
-    "cvUrl": "/cv/cv-oki-bilal-indratama.pdf",
+    "avatarUrl": "",
+    "cvUrl": "",
     "stats": {
       "projects": "10+",
       "years": "3+"
     },
     "socials": {
-      "github": "https://github.com/okibilal",
+      "github": "https://github.com/kepompong2816/",
       "linkedin": "https://linkedin.com/in/oki-bilal-indratama",
-      "instagram": "https://instagram.com/okibilal",
-      "x": "https://x.com/okibilal"
+      "instagram": "https://www.instagram.com/indratama_2816/"
     }
   },
+  "certifications": [
+    {
+      "id": "cert-bnsp",
+      "title": {
+        "id": "Pemrogram Basis Data",
+        "en": "Database Programmer"
+      },
+      "issuer": "BNSP",
+      "issued": {
+        "id": "Jul 2024",
+        "en": "Jul 2024"
+      },
+      "validUntil": {
+        "id": "Aktif · Berlaku 3 Tahun",
+        "en": "Active · 3-Year Validity"
+      },
+      "active": true,
+      "credentialUrl": "/sertificate/bnsp.jpg"
+    },
+    {
+      "id": "cert-fcc",
+      "title": {
+        "id": "Back End Dev & APIs",
+        "en": "Back End Dev & APIs"
+      },
+      "issuer": "freeCodeCamp",
+      "issued": {
+        "id": "Jul 2025",
+        "en": "Jul 2025"
+      },
+      "validUntil": {
+        "id": "Aktif · Tanpa Kedaluwarsa",
+        "en": "Active · No Expiration"
+      },
+      "active": true,
+      "credentialUrl": "https://www.freecodecamp.org/certification/kepompong2816/back-end-development-and-apis"
+    }
+  ],
+  "communityEvents": [
+    {
+      "id": "evt-surabayadev-12",
+      "title": {
+        "id": "12th Anniversary SurabayaDev — InnovateX: Building Solutions for the Future",
+        "en": "12th Anniversary SurabayaDev — InnovateX: Building Solutions for the Future"
+      },
+      "organizer": "SurabayaDev",
+      "role": {
+        "id": "Peserta",
+        "en": "Participant"
+      },
+      "date": {
+        "id": "12 Des 2026",
+        "en": "Dec 12, 2026"
+      },
+      "location": "Universitas 17 Agustus 1945 Surabaya",
+      "certificateUrl": "/sertificate/community-event/surabayadev-12anniv.jpg"
+    }
+  ],
   "services": [
     {
       "id": "srv-api",
@@ -34,11 +91,25 @@
         "en": "RESTful API & Backend Architecture"
       },
       "description": {
-        "id": "Merancang dan membangun API yang cepat, terstruktur, dan aman menggunakan Laravel maupun Golang dengan autentikasi JWT/OAuth dan dokumentasi rapi.",
-        "en": "Designing and building fast, structured, and secure APIs using Laravel or Golang with JWT/OAuth authentication and clean documentation."
+        "id": "Merancang dan membangun API yang cepat, terstruktur, dan aman menggunakan Laravel PHP maupun Golang dengan autentikasi JWT/OAuth dan dokumentasi rapi.",
+        "en": "Designing and building fast, structured, and secure APIs using Laravel PHP or Golang with JWT/OAuth authentication and clean documentation."
       },
-      "tags": ["Laravel", "Golang", "REST API", "JWT"],
+      "tags": ["Laravel PHP", "Golang", "REST API", "JWT"],
       "accent": "from-blue-500 to-cyan-400"
+    },
+    {
+      "id": "srv-fullstack",
+      "icon": "layout",
+      "title": {
+        "id": "Full-Stack Web & Frontend Development",
+        "en": "Full-Stack Web & Frontend Development"
+      },
+      "description": {
+        "id": "Pengembangan aplikasi web end-to-end mulai dari backend Laravel PHP / Go hingga antarmuka frontend responsif, integrasi API, dan alur pengguna yang intuitif.",
+        "en": "End-to-end web application development spanning Laravel PHP / Go backends to responsive frontend interfaces, API integration, and intuitive user flows."
+      },
+      "tags": ["Laravel PHP", "Golang", "Frontend", "Tailwind"],
+      "accent": "from-sky-500 to-indigo-400"
     },
     {
       "id": "srv-payment",
@@ -58,15 +129,29 @@
       "id": "srv-iot",
       "icon": "cpu",
       "title": {
-        "id": "Sistem IoT Real-Time & Worker",
-        "en": "Real-Time IoT & Background Workers"
+        "id": "Sistem IoT Real-Time & Kolaborasi Software–Hardware",
+        "en": "Real-Time IoT & Software–Hardware Collaboration"
       },
       "description": {
-        "id": "Pengembangan komunikasi perangkat IoT berbasis MQTT, pemrosesan antrean (queue worker), dan event-driven pipeline untuk transaksi real-time.",
-        "en": "Developing MQTT-based IoT device communication, queue workers, and event-driven pipelines for real-time transaction processing."
+        "id": "Berpengalaman dalam 2 proyek kolaborasi lintas divisi software dan hardware menggunakan protokol MQTT, queue worker asinkron, dan pipeline transaksi real-time.",
+        "en": "Experienced in 2 cross-division software and hardware collaboration projects using MQTT, asynchronous queue workers, and real-time transaction pipelines."
       },
-      "tags": ["MQTT", "Redis", "Queue Worker", "WebSocket"],
+      "tags": ["MQTT", "Software-Hardware", "Redis", "Queue Worker"],
       "accent": "from-emerald-500 to-teal-400"
+    },
+    {
+      "id": "srv-delivery",
+      "icon": "clipboard-check",
+      "title": {
+        "id": "Project Planning, PM, System Analysis & QA",
+        "en": "Project Planning, PM, System Analysis & QA"
+      },
+      "description": {
+        "id": "Menangani perencanaan proyek awal, manajemen proyek (PM), analisis sistem (SA) dan alur bisnis, hingga pengujian kualitas (QA) agar delivery tepat sasaran.",
+        "en": "Handling initial project planning, project management (PM), system analysis (SA), and quality assurance (QA) testing to ensure reliable delivery."
+      },
+      "tags": ["Project Planning", "PM", "System Analysis", "QA"],
+      "accent": "from-rose-500 to-pink-400"
     },
     {
       "id": "srv-cloud",
@@ -85,35 +170,113 @@
   ],
   "projects": [
     {
-      "id": "proj-iot-mqtt",
-      "title": "Real-Time IoT MQTT Transaction Engine",
-      "category": "IoT",
+      "id": "proj-url-shorter",
+      "title": "URL Shortener",
+      "category": "Fullstack",
+      "visibility": "public",
+      "status": "live",
       "description": {
-        "id": "Platform backend berbasis MQTT dan Laravel untuk memantau status perangkat IoT serta memproses transaksi secara real-time dengan latensi rendah.",
-        "en": "An MQTT and Laravel-powered backend platform for monitoring IoT device telemetry and processing real-time transactions with low latency."
+        "id": "Aplikasi pemendek tautan cepat dan ringan dengan dukungan custom alias, redirect instan, dan antarmuka web yang bersih.",
+        "en": "A fast and lightweight URL shortener featuring custom aliases, instant redirects, and a clean web interface."
       },
       "highlights": {
         "id": [
-          "Broker MQTT dengan topic isolation per perangkat",
-          "Queue worker asinkron untuk mencatat log transaksi",
-          "Dashboard monitoring status perangkat real-time"
+          "Pembuatan tautan pendek dengan alias kustom",
+          "Redirect cepat dan stabil pada domain publik",
+          "Antarmuka web responsif siap pakai"
         ],
         "en": [
-          "MQTT broker with per-device topic isolation",
-          "Asynchronous queue workers for transaction logging",
-          "Real-time device status monitoring dashboard"
+          "Short link generation with custom alias support",
+          "Fast and reliable redirects on a public domain",
+          "Clean, responsive web interface"
         ]
       },
-      "tags": ["Laravel", "MQTT", "Redis", "MySQL", "Worker"],
-      "imageUrl": "/images/projects/iot-mqtt.jpg",
+      "tags": ["Fullstack", "Web App", "REST API", "VPS"],
+      "imageUrl": "",
+      "repoUrl": "",
+      "liveUrl": "https://url-shorter.indratama.xyz",
+      "featured": true
+    },
+    {
+      "id": "proj-games-preview",
+      "title": "Games Preview",
+      "category": "Fullstack",
+      "visibility": "public",
+      "status": "coming-soon",
+      "description": {
+        "id": "Kumpulan mini-game berbasis web interaktif yang sedang dikembangkan secara lokal dan akan segera dirilis ke games.indratama.xyz.",
+        "en": "An interactive web-based mini-games showcase currently in local development and soon launching on games.indratama.xyz."
+      },
+      "highlights": {
+        "id": [
+          "Pengembangan interaktif berbasis browser",
+          "Status saat ini: pengembangan lokal (belum online)",
+          "Target domain rilis: games.indratama.xyz"
+        ],
+        "en": [
+          "Interactive browser-based game experiences",
+          "Current status: local development (not yet online)",
+          "Target release domain: games.indratama.xyz"
+        ]
+      },
+      "tags": ["Web Game", "Frontend", "Coming Soon"],
+      "imageUrl": "",
       "repoUrl": "",
       "liveUrl": "",
       "featured": true
     },
     {
+      "id": "proj-iot-mqtt",
+      "title": "Real-Time IoT MQTT Transaction Engine",
+      "category": "IoT",
+      "visibility": "private",
+      "status": "private",
+      "description": {
+        "id": "Platform backend berbasis MQTT dan Laravel untuk kolaborasi lintas divisi software & hardware guna memantau perangkat IoT dan memproses transaksi real-time.",
+        "en": "An MQTT and Laravel backend built in cross-division software & hardware collaboration to monitor IoT devices and process real-time transactions."
+      },
+      "highlights": {
+        "id": [
+          "Kolaborasi lintas divisi software & hardware berbasis protokol MQTT",
+          "Topic isolation per perangkat & validasi payload real-time",
+          "Queue worker asinkron untuk mencatat log transaksi secara konsisten"
+        ],
+        "en": [
+          "Cross-division software & hardware collaboration over MQTT",
+          "Per-device topic isolation & real-time payload validation",
+          "Asynchronous queue workers for consistent transaction logging"
+        ]
+      },
+      "tags": ["Laravel", "MQTT", "Software-Hardware", "Redis", "MySQL"],
+      "imageUrl": "",
+      "repoUrl": "",
+      "liveUrl": "",
+      "featured": true,
+      "caseStudy": {
+        "role": {
+          "id": "Back End Developer (Kolaborasi Software–Hardware)",
+          "en": "Back End Developer (Software–Hardware Collaboration)"
+        },
+        "challenge": {
+          "id": "Menangani komunikasi dua arah perangkat IoT dan tim hardware pada 2 proyek kolaborasi lintas divisi agar payload transaksi selalu sinkron tanpa kehilangan data.",
+          "en": "Handling bidirectional IoT device communication with hardware teams across 2 cross-division projects so transaction payloads stay synchronized with zero data loss."
+        },
+        "architecture": {
+          "id": "Broker MQTT dengan topic isolation per perangkat, validasi payload ketat, serta queue worker berbasis Redis untuk pencatatan transaksi asinkron ke MySQL dan monitoring status perangkat.",
+          "en": "MQTT broker with per-device topic isolation, strict payload validation, and Redis-backed queue workers for asynchronous MySQL transaction logging and device health monitoring."
+        },
+        "impact": {
+          "id": "Transaksi perangkat IoT tercatat konsisten secara real-time dengan latensi rendah dan kontrak data yang jelas antara tim software dan hardware.",
+          "en": "Real-time IoT transactions recorded consistently at low latency with clear data contracts between software and hardware teams."
+        }
+      }
+    },
+    {
       "id": "proj-stikes-pmb",
       "title": "PMB & Sistem Informasi Akademik (SIA)",
       "category": "Academic",
+      "visibility": "private",
+      "status": "private",
       "description": {
         "id": "Sistem terintegrasi untuk Penerimaan Mahasiswa Baru dan pengelolaan data akademik dosen serta mahasiswa di STIKES Pemkab Jombang.",
         "en": "An integrated Student Admission (PMB) and Academic Information System managing academic and administrative workflows at STIKES Pemkab Jombang."
@@ -131,15 +294,35 @@
         ]
       },
       "tags": ["Laravel", "MySQL", "Payment Gateway", "REST API"],
-      "imageUrl": "/images/projects/stikes-sia.jpg",
+      "imageUrl": "",
       "repoUrl": "",
       "liveUrl": "",
-      "featured": true
+      "featured": true,
+      "caseStudy": {
+        "role": {
+          "id": "Web Developer (End-to-End PMB & SIA)",
+          "en": "Web Developer (End-to-End PMB & SIA)"
+        },
+        "challenge": {
+          "id": "Proses pendaftaran mahasiswa baru, verifikasi pembayaran, dan pengelolaan data akademik sebelumnya terpisah sehingga rawan duplikasi dan keterlambatan rekap.",
+          "en": "Student admissions, payment verification, and academic administration were previously fragmented, leading to duplicate entries and slow reporting."
+        },
+        "architecture": {
+          "id": "Aplikasi terpadu Laravel & MySQL dengan alur PMB online, integrasi verifikasi pembayaran otomatis, serta modul KRS, penilaian, dan manajemen data dosen/mahasiswa.",
+          "en": "Unified Laravel & MySQL platform combining online admissions, automated payment verification, course registration (KRS), grading, and lecturer/student record management."
+        },
+        "impact": {
+          "id": "Mendigitalisasi siklus akademik dari pendaftaran hingga perkuliahan dalam satu ekosistem dengan integritas data relasional yang terjaga.",
+          "en": "Digitized the academic lifecycle from admission through coursework in one ecosystem with strong relational data integrity."
+        }
+      }
     },
     {
       "id": "proj-sijawara",
       "title": "SIJAWARA Business Incubator LMS",
       "category": "Fullstack",
+      "visibility": "private",
+      "status": "private",
       "description": {
         "id": "Platform e-learning dan inkubator bisnis untuk UPT Pelatihan Dinas Koperasi & UKM Jawa Timur guna mendukung pembelajaran daring UMKM.",
         "en": "An e-learning and business incubator platform for East Java Cooperatives & SMEs Training Unit to support online entrepreneurship learning."
@@ -157,36 +340,74 @@
         ]
       },
       "tags": ["Laravel", "AWS S3", "MySQL", "Bootstrap"],
-      "imageUrl": "/images/projects/sijawara.jpg",
+      "imageUrl": "",
       "repoUrl": "",
       "liveUrl": "",
-      "featured": true
+      "featured": true,
+      "caseStudy": {
+        "role": {
+          "id": "Web Developer (Full-Stack)",
+          "en": "Web Developer (Full-Stack)"
+        },
+        "challenge": {
+          "id": "Menyediakan platform pembelajaran dan inkubator bisnis yang ringan diakses oleh pelaku koperasi dan UMKM di berbagai daerah Jawa Timur beserta penyimpanan media yang skalabel.",
+          "en": "Delivering an accessible learning and business incubator platform for cooperatives and SMEs across East Java with scalable media storage."
+        },
+        "architecture": {
+          "id": "Platform e-learning Laravel & MySQL dengan manajemen modul kelas, evaluasi peserta, serta offloading aset materi dan dokumen pelatihan ke Amazon S3.",
+          "en": "Laravel & MySQL e-learning platform with course module management, participant evaluations, and training asset offloading to Amazon S3."
+        },
+        "impact": {
+          "id": "Memperluas jangkauan pelatihan dan pendampingan UMKM daring secara stabil tanpa membebani penyimpanan server aplikasi.",
+          "en": "Expanded online SME training and mentoring reach smoothly without burdening application server storage."
+        }
+      }
     },
     {
       "id": "proj-ubhinus-core",
-      "title": "University Core Backend & API Gateway",
+      "title": "Integrasi API Gateway",
       "category": "Backend",
+      "visibility": "private",
+      "status": "private",
       "description": {
-        "id": "Layanan back-end inti untuk operasional sistem informasi universitas dengan autentikasi JWT dan caching Redis.",
-        "en": "Core back-end services supporting university information system operations with JWT authentication and Redis caching."
+        "id": "Integrasi dan orkestrasi API Gateway antar modul layanan universitas untuk standardisasi routing, autentikasi JWT, dan caching Redis.",
+        "en": "API Gateway integration and orchestration across university service modules for standardized routing, JWT authentication, and Redis caching."
       },
       "highlights": {
         "id": [
-          "Standardisasi RESTful API antar modul kampus",
-          "Caching query berat dengan Redis untuk performa optimal",
+          "Integrasi terpusat & standardisasi kontrak RESTful API antar layanan",
+          "Caching query dan respons endpoint dengan Redis untuk performa optimal",
           "Role-based access control (RBAC) berbasis JWT"
         ],
         "en": [
-          "Standardized RESTful APIs across campus modules",
-          "Heavy query caching with Redis for optimal throughput",
+          "Centralized API Gateway integration & standardized RESTful contracts",
+          "Query and endpoint caching with Redis for optimal throughput",
           "JWT-based role-based access control (RBAC)"
         ]
       },
-      "tags": ["Golang", "Laravel", "JWT", "Redis", "MySQL"],
-      "imageUrl": "/images/projects/ubhinus-api.jpg",
+      "tags": ["API Gateway", "Golang", "Laravel", "JWT", "Redis"],
+      "imageUrl": "",
       "repoUrl": "",
       "liveUrl": "",
-      "featured": false
+      "featured": false,
+      "caseStudy": {
+        "role": {
+          "id": "Back End Developer",
+          "en": "Back End Developer"
+        },
+        "challenge": {
+          "id": "Berbagai layanan sistem informasi universitas membutuhkan titik masuk terpusat dengan autentikasi seragam dan performa stabil saat beban akses meningkat.",
+          "en": "Multiple university information services needed a centralized entry point with unified authentication and steady throughput under peak load."
+        },
+        "architecture": {
+          "id": "Integrasi API Gateway berbasis Golang & Laravel untuk standardisasi kontrak REST API, RBAC berbasis JWT lintas modul, dan caching respons berat menggunakan Redis.",
+          "en": "Golang & Laravel API Gateway integration providing standardized REST contracts, cross-module JWT RBAC, and Redis caching for heavy endpoints."
+        },
+        "impact": {
+          "id": "Meningkatkan stabilitas komunikasi antar layanan kampus dan mempercepat waktu respons endpoint inti.",
+          "en": "Improved inter-service stability across campus modules and accelerated core endpoint response times."
+        }
+      }
     }
   ],
   "experiences": [
@@ -203,26 +424,26 @@
       },
       "location": "On-site · Malang",
       "description": {
-        "id": "Merancang dan mengembangkan aplikasi web berbasis MQTT untuk sistem transaksi IoT secara real-time.",
-        "en": "Designing and developing MQTT-based web applications for real-time IoT transaction systems."
+        "id": "Merancang dan mengembangkan aplikasi web berbasis MQTT untuk sistem transaksi IoT real-time, termasuk 2 proyek kolaborasi lintas divisi software dan hardware.",
+        "en": "Designing and developing MQTT-based web applications for real-time IoT transaction systems, including 2 cross-division software and hardware collaboration projects."
       },
       "impact": {
-        "id": "Menangani komunikasi dua arah perangkat IoT dan memastikan pencatatan transaksi berjalan andal secara real-time.",
-        "en": "Handling bidirectional IoT device communication and ensuring reliable real-time transaction recording."
+        "id": "Menyelaraskan komunikasi dua arah antar divisi software dan hardware pada 2 proyek MQTT agar transaksi IoT berjalan andal secara real-time.",
+        "en": "Aligned bidirectional communication across software and hardware divisions on 2 MQTT projects for reliable real-time IoT transactions."
       },
       "responsibilities": {
         "id": [
-          "Merancang arsitektur subscriber/publisher MQTT untuk transaksi perangkat IoT",
-          "Membangun queue worker & validasi payload agar transaksi tetap konsisten",
-          "Mengoptimalkan query database dan monitoring status perangkat"
+          "Berkolaborasi langsung dengan tim hardware dalam 2 proyek IoT berbasis protokol MQTT",
+          "Merancang arsitektur subscriber/publisher MQTT, queue worker & validasi payload transaksi",
+          "Mengoptimalkan query database dan monitoring status perangkat real-time"
         ],
         "en": [
-          "Designed MQTT subscriber/publisher architecture for IoT device transactions",
-          "Built queue workers and payload validation to ensure transaction consistency",
-          "Optimized database queries and device health monitoring"
+          "Collaborated directly with hardware teams across 2 MQTT-based IoT projects",
+          "Designed MQTT subscriber/publisher architecture, queue workers, and payload validation",
+          "Optimized database queries and real-time device health monitoring"
         ]
       },
-      "tags": ["MQTT", "IoT", "Laravel", "Real-time"],
+      "tags": ["MQTT", "Software-Hardware", "IoT", "Laravel", "Real-time"],
       "accent": "from-blue-500 to-cyan-400"
     },
     {

@@ -20,23 +20,31 @@ export interface ProfileData {
     github: string;
     linkedin: string;
     instagram: string;
-    x: string;
   };
 }
 
 export interface ServiceItem {
   id: string;
-  icon: "server" | "credit-card" | "cpu" | "database";
+  icon: "server" | "credit-card" | "cpu" | "database" | "layout" | "clipboard-check";
   title: LocalizedText;
   description: LocalizedText;
   tags: string[];
   accent: string;
 }
 
+export interface ProjectCaseStudy {
+  role: LocalizedText;
+  challenge: LocalizedText;
+  architecture: LocalizedText;
+  impact: LocalizedText;
+}
+
 export interface ProjectItem {
   id: string;
   title: string;
   category: "Backend" | "IoT" | "Fullstack" | "Academic";
+  visibility: "public" | "private";
+  status?: "live" | "coming-soon" | "private";
   description: LocalizedText;
   highlights: {
     id: string[];
@@ -47,6 +55,27 @@ export interface ProjectItem {
   repoUrl: string;
   liveUrl: string;
   featured: boolean;
+  caseStudy?: ProjectCaseStudy;
+}
+
+export interface CertificationItem {
+  id: string;
+  title: LocalizedText;
+  issuer: string;
+  issued: LocalizedText;
+  validUntil?: LocalizedText;
+  active: boolean;
+  credentialUrl?: string;
+}
+
+export interface CommunityEventItem {
+  id: string;
+  title: LocalizedText;
+  organizer: string;
+  role: LocalizedText;
+  date: LocalizedText;
+  location: string;
+  certificateUrl?: string;
 }
 
 export interface ExperienceItem {
@@ -69,14 +98,7 @@ export interface PortfolioData {
   profile: ProfileData;
   services: ServiceItem[];
   projects: ProjectItem[];
+  certifications: CertificationItem[];
+  communityEvents: CommunityEventItem[];
   experiences: ExperienceItem[];
-}
-
-export interface ContactMessage {
-  id: string;
-  name: string;
-  email: string;
-  message: string;
-  createdAt: string;
-  read: boolean;
 }

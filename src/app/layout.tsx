@@ -14,36 +14,39 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://okibilal.dev"),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://porto.indratama.xyz"),
   title: {
-    default: "Oki Bilal Indratama | Back End Developer",
+    default: "Oki Bilal Indratama | Backend & Full-Stack Developer",
     template: "%s | Oki Bilal Indratama",
   },
   description:
-    "Portofolio Oki Bilal Indratama — Back End Developer berpengalaman dalam sistem scalable dan aman menggunakan Laravel, Golang, MQTT, Redis, dan AWS.",
+    "Portofolio Oki Bilal Indratama — Backend & Full-Stack Developer berpengalaman dengan Laravel PHP, Golang, Frontend, IoT MQTT (kolaborasi Software & Hardware), serta Project Planning, PM, SA & QA.",
   keywords: [
     "Oki Bilal Indratama",
-    "Back End Developer",
-    "Laravel Developer",
+    "Backend Developer",
+    "Full-Stack Developer",
+    "Laravel PHP Developer",
     "Golang Developer",
     "MQTT IoT",
-    "REST API",
+    "API Gateway",
+    "System Analyst",
+    "Project Manager",
     "Malang",
   ],
   openGraph: {
     type: "website",
     locale: "id_ID",
     alternateLocale: "en_US",
-    title: "Oki Bilal Indratama | Back End Developer",
+    title: "Oki Bilal Indratama | Backend & Full-Stack Developer",
     description:
-      "Portofolio Back End Developer — Laravel, Golang, MQTT IoT, Payment Gateway, & Redis.",
+      "Portofolio Backend & Full-Stack Developer — Laravel PHP, Golang, MQTT IoT, Payment Gateway, API Gateway, PM/SA/QA.",
     siteName: "Oki Bilal Indratama Portfolio",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Oki Bilal Indratama | Back End Developer",
+    title: "Oki Bilal Indratama | Backend & Full-Stack Developer",
     description:
-      "Portofolio Back End Developer — Laravel, Golang, MQTT IoT, Payment Gateway, & Redis.",
+      "Portofolio Backend & Full-Stack Developer — Laravel PHP, Golang, MQTT IoT, Payment Gateway, API Gateway, PM/SA/QA.",
   },
   robots: {
     index: true,

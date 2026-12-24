@@ -6,12 +6,12 @@ import { useLanguage } from "@/i18n/LanguageContext";
 import type { ProfileData } from "@/types/portfolio";
 
 const skills = [
-  { label: "Laravel", color: "from-red-500 to-red-600" },
+  { label: "Laravel PHP", color: "from-red-500 to-red-600" },
   { label: "Golang", color: "from-cyan-400 to-cyan-600" },
-  { label: "JavaScript", color: "from-yellow-400 to-yellow-600" },
+  { label: "MQTT IoT", color: "from-emerald-500 to-teal-600" },
+  { label: "React / Frontend", color: "from-sky-400 to-sky-600" },
   { label: "Tailwind", color: "from-teal-400 to-teal-600" },
-  { label: "React", color: "from-sky-400 to-sky-600" },
-  { label: "Node.js", color: "from-green-500 to-green-700" },
+  { label: "PM · SA · QA", color: "from-purple-500 to-pink-600" },
 ];
 
 export default function Hero({ profile }: { profile: ProfileData }) {
@@ -242,19 +242,6 @@ export default function Hero({ profile }: { profile: ProfileData }) {
                 </svg>
               </a>
             )}
-            {profile.socials.x && (
-              <a
-                href={profile.socials.x}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="X (Twitter) Profile"
-                className="text-gray-400 hover:text-white transition-colors"
-              >
-                <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                  <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
-                </svg>
-              </a>
-            )}
           </div>
         </div>
 
@@ -308,7 +295,7 @@ export default function Hero({ profile }: { profile: ProfileData }) {
                       OB
                     </span>
                     <span className="text-[10px] font-mono text-gray-500 mt-1 uppercase tracking-widest">
-                      Back End Dev
+                      Backend · Full-Stack
                     </span>
                   </div>
                 )}

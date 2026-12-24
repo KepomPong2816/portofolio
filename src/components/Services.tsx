@@ -2,7 +2,14 @@
 import { useEffect, useRef } from "react";
 import gsap from "gsap";
 import ScrollTrigger from "gsap/ScrollTrigger";
-import { Server, CreditCard, Cpu, Database } from "lucide-react";
+import {
+  Server,
+  CreditCard,
+  Cpu,
+  Database,
+  Layout,
+  ClipboardCheck,
+} from "lucide-react";
 import { useLanguage } from "@/i18n/LanguageContext";
 import type { ServiceItem } from "@/types/portfolio";
 
@@ -13,6 +20,8 @@ const iconMap = {
   "credit-card": CreditCard,
   cpu: Cpu,
   database: Database,
+  layout: Layout,
+  "clipboard-check": ClipboardCheck,
 };
 
 export default function Services({ services }: { services: ServiceItem[] }) {
@@ -23,14 +32,23 @@ export default function Services({ services }: { services: ServiceItem[] }) {
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
     const ctx = gsap.context(() => {
-      gsap.from(".service-elem", {
-        y: 35,
-        opacity: 0,
-        duration: 0.8,
-        stagger: 0.1,
-        ease: "power3.out",
-        scrollTrigger: { trigger: sectionRef.current, start: "top 80%" },
-      });
+      gsap.fromTo(
+        ".service-elem",
+        { y: 24, opacity: 0 },
+        {
+          y: 0,
+          opacity: 1,
+          duration: 0.7,
+          stagger: 0.08,
+          ease: "power3.out",
+          clearProps: "transform,opacity",
+          scrollTrigger: {
+            trigger: sectionRef.current,
+            start: "top 85%",
+            once: true,
+          },
+        }
+      );
     }, sectionRef);
     return () => ctx.revert();
   }, []);
@@ -69,7 +87,7 @@ export default function Services({ services }: { services: ServiceItem[] }) {
             return (
               <div
                 key={srv.id}
-                className="service-elem glass-panel rounded-2xl p-6 md:p-7 relative overflow-hidden group hover:bg-white/[0.04] hover:border-white/15 transition-all duration-300"
+                className="service-elem glass-panel rounded-2xl p-6 md:p-7 relative overflow-hidden group hover:bg-white/[0.04] hover:border-white/15 transition-colors duration-300"
               >
                 <div
                   className={`absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r ${srv.accent} opacity-50 group-hover:opacity-100 transition-opacity`}

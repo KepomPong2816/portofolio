@@ -1,10 +1,33 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useLanguage } from "@/i18n/LanguageContext";
+
+const sectionIds = ["home", "about", "services", "projects", "experience", "contact"] as const;
 
 export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [activeSection, setActiveSection] = useState<string>("home");
   const { t, locale, setLocale } = useLanguage();
+
+  useEffect(() => {
+    const elements = sectionIds
+      .map((id) => document.getElementById(id))
+      .filter((el): el is HTMLElement => Boolean(el));
+    if (elements.length === 0) return;
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const visible = entries.find((entry) => entry.isIntersecting);
+        if (visible?.target?.id) {
+          setActiveSection(visible.target.id);
+        }
+      },
+      { rootMargin: "-40% 0px -55% 0px" }
+    );
+
+    elements.forEach((el) => observer.observe(el));
+    return () => observer.disconnect();
+  }, []);
 
   const navLinks = [
     { label: t.nav.home, href: "#home" },
@@ -31,15 +54,23 @@ export default function Navbar() {
 
         {/* Desktop nav links */}
         <div className="hidden md:flex items-center gap-1">
-          {navLinks.map((link) => (
-            <a
-              key={link.href}
-              href={link.href}
-              className="px-3 py-2 text-sm text-gray-400 hover:text-white transition-colors rounded-lg hover:bg-white/5"
-            >
-              {link.label}
-            </a>
-          ))}
+          {navLinks.map((link) => {
+            const id = link.href.replace("#", "");
+            const isActive = activeSection === id;
+            return (
+              <a
+                key={link.href}
+                href={link.href}
+                className={`px-3 py-2 text-sm transition-colors rounded-lg ${
+                  isActive
+                    ? "text-white bg-white/10 font-medium"
+                    : "text-gray-400 hover:text-white hover:bg-white/5"
+                }`}
+              >
+                {link.label}
+              </a>
+            );
+          })}
         </div>
 
         {/* Right side */}
@@ -100,16 +131,24 @@ export default function Navbar() {
       {/* Mobile menu */}
       {mobileOpen && (
         <div className="md:hidden bg-[#0a0a1a]/95 backdrop-blur-xl border-t border-white/5 px-6 pb-6 pt-2">
-          {navLinks.map((link) => (
-            <a
-              key={link.href}
-              href={link.href}
-              onClick={() => setMobileOpen(false)}
-              className="block py-2.5 text-sm text-gray-400 hover:text-white transition-colors border-b border-white/5"
-            >
-              {link.label}
-            </a>
-          ))}
+          {navLinks.map((link) => {
+            const id = link.href.replace("#", "");
+            const isActive = activeSection === id;
+            return (
+              <a
+                key={link.href}
+                href={link.href}
+                onClick={() => setMobileOpen(false)}
+                className={`block py-2.5 text-sm transition-colors border-b border-white/5 ${
+                  isActive
+                    ? "text-white font-semibold"
+                    : "text-gray-400 hover:text-white"
+                }`}
+              >
+                {link.label}
+              </a>
+            );
+          })}
           <div className="pt-4 flex items-center justify-between">
             <div className="flex items-center gap-2">
               <span className="text-xs text-gray-400 font-mono">Bahasa / Language:</span>

@@ -1,0 +1,76 @@
+name: Deploy Portfolio to VPS
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-porto-production
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: production
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build static export
+        env:
+          NEXT_PUBLIC_SITE_URL: https://porto.indratama.xyz
+          NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY: ${{ secrets.NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY }}
+        run: npm run build
+
+      - name: Package static release tarball
+        run: |
+          test -f out/index.html
+          if [ -n "$(find out -type l)" ]; then
+            echo "Error: symlinks are not allowed in release tarball"
+            exit 1
+          fi
+          tar -czf porto-release.tar.gz -C out .
+
+      - name: Upload and deploy to VPS
+        env:
+          VPS_HOST: ${{ secrets.VPS_HOST }}
+          VPS_PORT: ${{ secrets.VPS_PORT }}
+          VPS_SSH_KEY: ${{ secrets.VPS_SSH_KEY }}
+          VPS_HOST_KEY: ${{ secrets.VPS_HOST_KEY }}
+        run: |
+          set -euo pipefail
+          install -d -m 700 ~/.ssh
+          printf '%s\n' "$VPS_SSH_KEY" > ~/.ssh/id_porto
+          chmod 600 ~/.ssh/id_porto
+          printf '%s\n' "$VPS_HOST_KEY" > ~/.ssh/known_hosts
+          chmod 644 ~/.ssh/known_hosts
+
+          PORT="${VPS_PORT:-22}"
+          scp -i ~/.ssh/id_porto -P "$PORT" \
+            -o StrictHostKeyChecking=yes \
+            -o UserKnownHostsFile=~/.ssh/known_hosts \
+            porto-release.tar.gz "agent-porto@${VPS_HOST}:/home/agent-porto/porto-release.tar.gz"
+
+          ssh -i ~/.ssh/id_porto -p "$PORT" \
+            -o StrictHostKeyChecking=yes \
+            -o UserKnownHostsFile=~/.ssh/known_hosts \
+            "agent-porto@${VPS_HOST}" "sudo /usr/local/bin/porto-ctl deploy"
+
+      - name: Verify live HTTPS endpoint
+        run: curl -fsSI https://porto.indratama.xyz/
+
+      - name: Cleanup temporary files
+        if: always()
+        run: rm -f ~/.ssh/id_porto porto-release.tar.gz
