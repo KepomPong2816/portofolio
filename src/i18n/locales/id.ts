@@ -75,7 +75,7 @@ const id: Translations = {
     titleHighlight: "Pilihan",
     subtitle: "> Showcase publik yang siap diakses dan sistem produksi private dari pengalaman kerja",
     showcaseTitle: "Public Showcase",
-    showcaseSubtitle: "Proyek publik yang sudah dapat dipratinjau serta rilis yang segera hadir",
+    showcaseSubtitle: "Proyek publik yang sudah online dan dapat langsung dipratinjau",
     privateWorkTitle: "Private / Work Projects (NDA)",
     privateWorkSubtitle: "Sistem produksi internal & klien dengan kode sumber bersifat rahasia",
     allCategories: "Semua",

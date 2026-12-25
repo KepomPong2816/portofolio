@@ -199,30 +199,30 @@
     },
     {
       "id": "proj-games-preview",
-      "title": "Games Preview",
+      "title": "GAMER.LOG — Games Progress Tracker",
       "category": "Fullstack",
       "visibility": "public",
-      "status": "coming-soon",
+      "status": "live",
       "description": {
-        "id": "Kumpulan mini-game berbasis web interaktif yang sedang dikembangkan secara lokal dan akan segera dirilis ke games.indratama.xyz.",
-        "en": "An interactive web-based mini-games showcase currently in local development and soon launching on games.indratama.xyz."
+        "id": "Dashboard personal untuk melacak progres gameplay lintas game (StarSavior, GFL2: Exilium, Arknights: Endfield, War Thunder) dengan KPI agregat, detail skuad/milestone per judul, dan linimasa progres.",
+        "en": "A personal gameplay progression dashboard tracking multiple titles (StarSavior, GFL2: Exilium, Arknights: Endfield, War Thunder) with aggregate KPIs, per-game roster/milestone views, and a cross-game progress timeline."
       },
       "highlights": {
         "id": [
-          "Pengembangan interaktif berbasis browser",
-          "Status saat ini: pengembangan lokal (belum online)",
-          "Target domain rilis: games.indratama.xyz"
+          "Pelacakan progres, jam bermain, milestone, dan unit aktif di 4 judul game sekaligus",
+          "Halaman detail per game dengan instant hover prefetch menggunakan Inertia + React + Go",
+          "Linimasa pencapaian lintas game (Recent Progress Timeline) dan indikator sinkronisasi profil Steam"
         ],
         "en": [
-          "Interactive browser-based game experiences",
-          "Current status: local development (not yet online)",
-          "Target release domain: games.indratama.xyz"
+          "Tracks completion progress, playtime, milestones, and active units across 4 game titles",
+          "Per-game command detail pages with instant hover prefetch powered by Inertia + React + Go",
+          "Cross-game Recent Progress Timeline and Steam profile partial-sync integration"
         ]
       },
-      "tags": ["Web Game", "Frontend", "Coming Soon"],
+      "tags": ["Golang", "Inertia.js", "React", "Fullstack", "Dashboard"],
       "imageUrl": "",
       "repoUrl": "",
-      "liveUrl": "",
+      "liveUrl": "https://games.indratama.xyz",
       "featured": true
     },
     {

@@ -196,7 +196,7 @@ const en: Translations = {
     titleHighlight: "Projects",
     subtitle: "> Public live showcases and private production systems I engineered",
     showcaseTitle: "Public Showcase",
-    showcaseSubtitle: "Projects ready to explore and upcoming public previews",
+    showcaseSubtitle: "Live public projects ready to explore directly",
     privateWorkTitle: "Private / Work Projects (NDA)",
     privateWorkSubtitle: "Internal and client production systems with confidential source code",
     allCategories: "All",
